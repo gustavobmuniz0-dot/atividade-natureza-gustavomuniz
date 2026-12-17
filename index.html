@@ -1,14 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mundo da Natureza</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>Meu Primeiro Projeto</h1>
 
-    <h2>Boa noite</h2>
-    
+<body>
+    <header class="banner">
+        <div class="logo">
+           <img src="IMG/LOGO%20NATUREZA.png" alt="Logo Natureza">
+           <span>Mundo Natureza</span>
+        </div>
+        <nav class="menu" aria-label="Navegação principal">
+            <a href="#galeria">Galeria</a>
+            <a href="#curiosidades">Curiosidades</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <div class="conteudo-principal">
+        <main class="grid-card" id="galeria">
+            <article class="card">
+                <h2>Florestas Tropicais</h2>
+                <p>As florestas tropicais são ecossistemas ricos em biodiversidade, abrigando mais da metade das espécies de plantas e animais do planeta. Elas ajudam na produção de oxigênio, no controle das chuvas e no equilíbrio do clima.</p>
+            </article>
+
+            <article class="card">
+                <h2>Oceanos</h2>
+                <p>Os oceanos cobrem mais de 70% da superfície da Terra e são essenciais para a regulação do clima e a vida marinha. Além de servirem de lar para milhões de espécies, eles produzem grande parte do oxigênio que respiramos.</p>
+            </article>
+
+            <article class="card">
+                <h2>Montanhas</h2>
+                <p>As montanhas abrigam espécies únicas adaptadas ao frio e à altitude. Elas também funcionam como fontes importantes de água doce, pois o derretimento da neve alimenta rios e lagos de várias regiões.</p>
+            </article>
+
+            <article class="card">
+                <h2>Desertos</h2>
+                <p>Mesmo com pouquíssima chuva e temperaturas extremas, os desertos possuem plantas e animais incríveis que aprenderam a guardar água e se adaptar à seca para sobreviver nesse ambiente.</p>
+            </article>
+         </main>
+
+        <aside class="sidebar">
+            <section class="curiosidades" id="curiosidades">
+                <h2>Curiosidades</h2>
+                <ul>
+                    <li>As abelhas são responsáveis pela polinização de muitas plantas, desempenhando um papel crucial na agricultura.</li>
+                    <li>O desmatamento contribui para a perda de biodiversidade e afeta o equilíbrio dos ecossistemas.</li>
+                    <li>As tartarugas marinhas podem viver por mais de 100 anos e desempenham um papel importante nos ecossistemas marinhos.</li>
+                </ul>
+            </section>
+
+            <section class="dicas" id="dicas">
+                <h2>Dicas de Conservação</h2>
+                <ul>
+                    <li>Reduza o consumo de plástico e opte por produtos reutilizáveis.</li>
+                    <li>Plante árvores e participe de projetos de reflorestamento.</li>
+                    <li>Evite o desperdício de água e energia em sua rotina diária.</li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <section class="secao-contato" id="contato">
+        <h2>Entre em Contato</h2>
+        <form id="form-contato">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" maxlength="14">
+
+            <label for="data-nasc">Data de nascimento</label>
+            <input type="date" id="data-nasc" name="data-nasc">
+
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" maxlength="15">
+
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+                <option value="duvida">Dúvida</option>
+                <option value="sugestao">Sugestão</option>
+                <option value="elogio">Elogio</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..." required></textarea>
+
+            <div class="checkbox-termos">
+                <input type="checkbox" id="termos" name="termos" required>
+                <label for="termos">Aceito os termos e condições *</label>
+            </div>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer class="rodape">
+        <div class="coluna-rodape">
+            <h3>Sobre nós</h3>
+            <p>Projeto dedicado a compartilhar informações e curiosidades sobre a natureza e sua preservação.</p>
+        </div>
+        <div class="coluna-rodape">
+            <h3>Contato</h3>
+            <p>Email: contato@mundodanatureza.com</p>
+            <p>Telefone: (51) 99999-9999</p>
+        </div>
+        <div class="coluna-rodape">
+            <h3>Redes sociais</h3>
+            <p>Instagram: @mundodanatureza</p>
+            <p>Facebook: /mundodanatureza</p>
+        </div>
+    </footer>
 </body>
 </html>
